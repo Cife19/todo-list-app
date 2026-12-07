@@ -1,0 +1,54 @@
+body {
+ 
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+
+.todo-card {
+  border: none;          
+  border-radius: 16px;   
+}
+
+.todo-text {
+  word-break: break-word;
+  cursor: pointer;
+}
+
+.todo-checkbox {
+  width: 1.4rem;
+  height: 1.4rem;
+  cursor: pointer;
+}
+
+.completed .todo-text {
+  text-decoration: line-through;
+  color: #6c757d;                
+}
+
+/* ---------- Small screens (phones) ---------- */
+@media (max-width: 575.98px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+  
+  .list-group-item {
+    padding: 0.85rem 0.75rem;
+  }
+}
+
+/* ---------- Large screens (desktops) ---------- */
+@media (min-width: 992px) {
+  .todo-card {
+    margin-top: 1rem;
+  }
+}
+
+
+#btn {
+    border-radius : 10px
+}
+
+#clear-completed:hover {
+    background-color: yellow;
+}
